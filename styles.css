@@ -1,0 +1,140 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders&family=Lexend+Deca&display=swap');
+
+body {
+  display: flex;
+  justify-content: center;
+  margin: 10px;
+}
+
+h1 {
+  font-family: "Big Shoulders", sans-serif;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+p {
+  font-family: "Lexend Deca", sans-serif;
+  font-weight: 400;
+  color: hsla(0, 0%, 100%, 0.75);
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  width: 100%;
+  max-width: 1440px;
+  margin: auto 0;
+}
+
+.card-1, .card-2, .card-3 {
+  flex: 1;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-1 {
+  background-color: hsl(31, 77%, 52%);
+  border-radius: 10px 0 0 10px;
+}
+
+.card-2 {
+  background-color: hsl(184, 100%, 22%);
+}
+
+.card-3 {
+  background-color: hsl(179, 100%, 13%);
+  border-radius: 0 10px 10px 0;
+}
+
+.icon {
+  margin-bottom: 10px;
+}
+
+.copy {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  margin-bottom: 50px;
+}
+
+button {
+  background-color: #ffffff;
+  border-radius: 60px;
+  padding: 15px 30px;
+  font-family: 'Lexend Deca', sans-serif;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.learnMore-1 button {
+  border: 1px solid hsl(31, 77%, 52%);
+  color: hsl(31, 77%, 52%);
+}
+
+.learnMore-2 button {
+  border: 1px solid hsl(184, 100%, 22%);
+  color: hsl(184, 100%, 22%);
+}
+
+.learnMore-3 button {
+  border: 1px solid hsl(179, 100%, 13%);
+  color: hsl(179, 100%, 13%);
+}
+
+.learnMore-1 button:hover,
+.learnMore-1 button:focus,
+.learnMore-1 button:active,
+.learnMore-2 button:hover,
+.learnMore-2 button:focus,
+.learnMore-2 button:active,
+.learnMore-3 button:hover,
+.learnMore-3 button:focus,
+.learnMore-3 button:active {
+  background-color: transparent;
+  color: #ffffff;
+  border-color: #ffffff;
+  outline: none;
+}
+
+.learnMore-1 button a,
+.learnMore-2 button a,
+.learnMore-3 button a {
+  color: inherit;
+}
+
+.learnMore-1 button:hover a,
+.learnMore-1 button:focus a,
+.learnMore-1 button:active a,
+.learnMore-2 button:hover a,
+.learnMore-2 button:focus a,
+.learnMore-2 button:active a,
+.learnMore-3 button:hover a,
+.learnMore-3 button:focus a,
+.learnMore-3 button:active a {
+  color: #ffffff;
+}
+
+@media screen and (max-width: 480px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .card-1 {
+    border-radius: 10px 10px 0 0;
+  }
+
+  .card-3 {
+    border-radius: 0 0 10px 10px;
+  }
+}
